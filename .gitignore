@@ -1,0 +1,7 @@
+certs/
+*.pfx
+*.key
+*.crt
+*.cer
+wisecow.sh.backup
+response
