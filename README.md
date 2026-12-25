@@ -49,7 +49,8 @@ Kubernetes manifests are available in the `k8s/` directory.
 ### Apply Kubernetes Manifests
 
 ```bash
-kubectl apply -f k8s/
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
 ```
 
 ### Check Deployment
