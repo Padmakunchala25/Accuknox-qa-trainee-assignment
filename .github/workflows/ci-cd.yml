@@ -47,9 +47,9 @@ jobs:
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
-
       - name: Deploy to Kubernetes
-        shell: powershell
+        shell: cmd
         run: |
           kubectl set image deployment/wisecow wisecow=${{ env.IMAGE_NAME }}:${{ github.sha }}
           kubectl rollout status deployment/wisecow
+      
