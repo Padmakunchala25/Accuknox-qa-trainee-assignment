@@ -41,11 +41,10 @@ docker build -t wisecow:1.4 .
 
 ## Kubernetes Deployment
 
-Kubernetes manifests are available in the `k8s/` directory.
+Kubernetes manifests are available in the root directory.
 
-- `k8s/deployment.yaml` – Deploys the application.
-- `k8s/service.yaml` – Exposes the application using a NodePort service.
-
+- `deployment.yaml` – Deploys the application.
+- `service.yaml` – Exposes the application using a NodePort service.
 ### Apply Kubernetes Manifests
 
 ```bash
